@@ -1,0 +1,54 @@
+Variable,Data Type,Decision,Role,Leakage Risk,Transformation,Business Justification
+Customer ID,object,Exclude from model,Identifier,None,Keep only for traceability,Unique customer identifier with no predictive meaning
+Gender,object,Audit and sensitivity test,Fairness attribute,Low,Categorical encoding if retained,Useful for fairness evaluation but sensitive for decision-making
+Age,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Under 30,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Senior Citizen,object,Audit and sensitivity test,Fairness attribute,Low,Categorical encoding if retained,Useful for fairness evaluation but sensitive for decision-making
+Married,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Dependents,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Number of Dependents,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Quarter_x,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Referred a Friend,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Number of Referrals,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Tenure in Months,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Offer,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Phone Service,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Avg Monthly Long Distance Charges,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Multiple Lines,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Internet Service,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Internet Type,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Avg Monthly GB Download,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Online Security,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Online Backup,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Device Protection Plan,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Premium Tech Support,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Streaming TV,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Streaming Movies,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Streaming Music,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Unlimited Data,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Contract,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Paperless Billing,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Payment Method,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Monthly Charge,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Total Charges,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Total Refunds,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Total Extra Data Charges,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Total Long Distance Charges,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Total Revenue,float64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Quarter_y,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Satisfaction Score,int64,Target construction only,Target source,Target,Convert into NPS category,Used to construct the NPS target and removed from predictors
+Customer Status,object,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+Churn Label,object,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+Churn Value,int64,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+Churn Score,int64,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+CLTV,int64,Candidate predictor,Numerical predictor,Low,Imputation and optional scaling,Potentially useful numerical customer information
+Churn Category,object,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+Churn Reason,object,Exclude from model,Leakage variable,High,Remove before training,Contains churn outcomes or post-event information
+Country,object,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+State,object,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+City,object,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+Zip Code,int64,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+Lat Long,object,Candidate predictor,Categorical predictor,Low,Imputation and categorical encoding,Potentially useful customer or service information
+Latitude,float64,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+Longitude,float64,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy
+Population,int64,Sensitivity test,Geographic context,Low,Review granularity before modeling,May improve prediction but can act as a socioeconomic proxy

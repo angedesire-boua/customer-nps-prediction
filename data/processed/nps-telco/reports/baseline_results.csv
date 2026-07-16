@@ -1,0 +1,3 @@
+,macro_F1,balanced_acc,QWK,recall_Detractor
+split_random,0.4295,0.4695,0.257,0.4944
+split_biased,0.4102,0.4754,0.2401,0.4853
