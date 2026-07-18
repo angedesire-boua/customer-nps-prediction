@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📊 Customer NPS Prediction for a Telecom Operator
+#  Customer NPS Prediction for a Telecom Operator
 
 ### End-to-End Machine Learning Pipeline for Predicting Customer Satisfaction
 
@@ -18,7 +18,7 @@
 </div>
 
 ---
-# 🖥️ Dashboard Preview
+#  Dashboard Preview
 
 <p align="center">
 
@@ -31,7 +31,7 @@ The dashboard provides business users with a complete overview of the project, i
 It serves as the entry point of the Streamlit application and summarizes the complete Machine Learning solution in a single interface.
 
 ---
-# 🚀 Project Overview
+#  Project Overview
 
 Customer satisfaction is one of the strongest indicators of customer loyalty in the telecommunications industry. Unfortunately, only a small proportion of customers respond to satisfaction surveys, leaving organizations with limited visibility into the experience of most of their customer base.
 
@@ -41,29 +41,29 @@ Rather than focusing solely on predictive performance, the project demonstrates 
 
 The solution enables telecom operators to:
 
-- 🔴 Identify customers at high risk of becoming Detractors
-- 📈 Prioritize retention campaigns
-- 🧠 Understand the key drivers of customer satisfaction
-- 💼 Support data-driven business decisions
-- 🚀 Move from reactive to proactive customer experience management
+-  Identify customers at high risk of becoming Detractors
+-  Prioritize retention campaigns
+-  Understand the key drivers of customer satisfaction
+-  Support data-driven business decisions
+-  Move from reactive to proactive customer experience management
 
 ---
 
-# ⭐ Key Features
+#  Key Features
 
-- ✅ End-to-End Data Science Workflow
-- ✅ Business-Oriented Machine Learning Solution
-- ✅ Random Forest Classification Pipeline
-- ✅ Automated Data Preprocessing
-- ✅ Explainable AI using SHAP
-- ✅ Interactive Streamlit Application
-- ✅ Individual Customer Prediction
-- ✅ Batch Portfolio Scoring
-- ✅ Business Recommendations
-- ✅ Production-Ready Project Structure
+-  End-to-End Data Science Workflow
+-  Business-Oriented Machine Learning Solution
+-  Random Forest Classification Pipeline
+-  Automated Data Preprocessing
+-  Explainable AI using SHAP
+-  Interactive Streamlit Application
+-  Individual Customer Prediction
+-  Batch Portfolio Scoring
+-  Business Recommendations
+-  Production-Ready Project Structure
 
 ---
-# 🏢 Business Context
+#  Business Context
 
 In the telecommunications industry, customer satisfaction is a critical driver of customer loyalty, revenue growth, and long-term profitability. Companies routinely collect feedback through customer satisfaction surveys, but only a small fraction of customers actually respond.
 
@@ -84,25 +84,25 @@ Instead of waiting for survey responses, the proposed solution enables organizat
 
 ---
 
-# 🎯 Project Objectives
+#  Project Objectives
 
 The objective of this project is to develop an **end-to-end Machine Learning solution** capable of predicting customer satisfaction before survey completion.
 
 More specifically, the project aims to:
 
-- 🎯 Predict the NPS category of telecom customers
-- 📊 Build a production-ready Machine Learning pipeline
-- 🧹 Develop a robust data preparation workflow
-- 📈 Analyze customer behaviour through EDA
-- 🤖 Compare and evaluate classification models
-- 🧠 Explain model predictions using SHAP
-- 🌐 Deploy the solution using Streamlit
-- 💼 Generate actionable business recommendations
+-  Predict the NPS category of telecom customers
+-  Build a production-ready Machine Learning pipeline
+-  Develop a robust data preparation workflow
+-  Analyze customer behaviour through EDA
+-  Compare and evaluate classification models
+-  Explain model predictions using SHAP
+-  Deploy the solution using Streamlit
+-  Generate actionable business recommendations
 
 Ultimately, the project demonstrates how Machine Learning can support proactive customer experience management and improve customer retention strategies.
 
 ---
-# 📊 Dataset Overview
+#  Dataset Overview
 
 The project is based on the **IBM Telco Customer Churn** dataset, a widely used benchmark for customer analytics and predictive modeling.
 
@@ -134,7 +134,7 @@ The analytical dataset includes variables related to:
 
 ---
 
-# 🎯 Target Definition
+#  Target Definition
 
 The prediction target was engineered from the original customer satisfaction score.
 
@@ -150,7 +150,7 @@ The business objective is to identify customers who are likely to become **Detra
 
 ---
 
-# ⚙️ End-to-End Workflow
+#  End-to-End Workflow
 
 The project follows an end-to-end workflow inspired by the **CRISP-DM** methodology.
 
@@ -162,22 +162,22 @@ The project follows an end-to-end workflow inspired by the **CRISP-DM** methodol
 
 The workflow consists of the following stages:
 
-1. 🏢 Business Understanding
-2. 📊 Data Understanding
-3. 🧹 Data Preparation
-4. 📈 Exploratory Data Analysis
-5. 🛠 Feature Engineering
-6. 🤖 Machine Learning
-7. 📊 Model Evaluation
-8. 🧠 Explainability (SHAP)
-9. 🌐 Streamlit Deployment
-10. 💼 Business Recommendations
+1.  Business Understanding
+2.  Data Understanding
+3.  Data Preparation
+4.  Exploratory Data Analysis
+5.  Feature Engineering
+6.  Machine Learning
+7.  Model Evaluation
+8.  Explainability (SHAP)
+9.  Streamlit Deployment
+10. Business Recommendations
 
 Each stage contributes to transforming raw customer data into actionable business insights.
 
 ---
 
-# 🧹 Data Preparation
+#  Data Preparation
 
 A dedicated preprocessing workflow was developed to ensure data quality and reproducibility before model training.
 
@@ -201,7 +201,7 @@ To simulate a realistic business scenario:
 This strategy closely reflects how customer satisfaction prediction models are deployed in production.
 
 ---
-# 📈 Exploratory Data Analysis
+#  Exploratory Data Analysis
 
 A comprehensive exploratory analysis was performed to better understand customer behaviour and identify the factors influencing satisfaction.
 
@@ -228,7 +228,7 @@ These findings guided feature selection and model development.
 
 ---
 
-# 🤖 Machine Learning Pipeline
+#  Machine Learning Pipeline
 
 The predictive model is implemented as a **Scikit-learn Pipeline**, ensuring that every preprocessing step applied during training is automatically reproduced during inference.
 
@@ -292,7 +292,7 @@ This allows the Streamlit application to generate predictions directly without r
 
 ---
 
-# 📊 Model Evaluation
+#  Model Evaluation
 
 Model performance was assessed using metrics suitable for an imbalanced multiclass classification problem.
 
@@ -350,7 +350,7 @@ The application also documents the modelling methodology, limitations, and respo
 
 ---
 
-# 🧠 Explainable AI
+#  Explainable AI
 
 Understanding **why** a prediction is made is as important as the prediction itself.
 
@@ -392,7 +392,7 @@ This enables business users to better understand customer behavior and take targ
 
 ---
 
-# 🖥️ Streamlit Application
+#  Streamlit Application
 
 To make the predictive model accessible to non-technical users, the solution has been deployed as a professional multi-page **Streamlit application**.
 
@@ -415,7 +415,7 @@ The dashboard summarizes:
 
 ---
 
-## 👤 Individual Customer Prediction
+##  Individual Customer Prediction
 
 <p align="center">
 <img src="figures/individual_prediction_form.png" width="95%">
@@ -436,7 +436,7 @@ Prediction results include:
 
 ---
 
-## 📂 Batch Prediction
+##  Batch Prediction
 
 The application also supports portfolio-level scoring by uploading CSV datasets.
 
@@ -463,7 +463,7 @@ Prediction results include:
 
 ---
 
-## 📈 Business Insights
+##  Business Insights
 
 The application also provides decision-support dashboards designed for business users.
 
@@ -477,7 +477,7 @@ These dashboards include:
 
 ---
 
-# 🚀 Installation
+#  Installation
 
 Clone the repository
 
@@ -520,7 +520,7 @@ streamlit run app/streamlit_app.py
 
 ---
 
-# 🛠️ Technology Stack
+#  Technology Stack
 
 | Category | Technologies |
 |-----------|--------------|
@@ -534,7 +534,7 @@ streamlit run app/streamlit_app.py
 | Version Control | Git, GitHub |
 
 ---
-# 📂 Repository Structure
+#  Repository Structure
 
 ```text
 customer-nps-prediction/
@@ -564,7 +564,7 @@ customer-nps-prediction/
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 Potential future enhancements include:
 
@@ -590,15 +590,15 @@ Passionate about Machine Learning, Explainable AI, Business Analytics and Data S
 
 ### Connect with me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/ange-désiré-boua-661074274
-- 🐙 GitHub: https://github.com/angedesire-boua
-- 📧 Email: angedesireboua@gmail.com
+-  LinkedIn: https://www.linkedin.com/in/ange-désiré-boua-661074274
+-  GitHub: https://github.com/angedesire-boua
+-  Email: angedesireboua@gmail.com
 
 ---
 
 <div align="center">
 
-### ⭐ If you found this project useful, consider giving it a star!
+###  If you found this project useful, consider giving it a star!
 
 **Thank you for visiting this repository.**
 
