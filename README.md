@@ -37,7 +37,7 @@ Customer satisfaction is one of the strongest indicators of customer loyalty in 
 
 This project addresses that challenge by developing an **end-to-end Machine Learning solution** capable of predicting the **Net Promoter Score (NPS)** category of telecom customers **before** they complete a survey.
 
-Rather than focusing solely on predictive performance, the project demonstrates the complete lifecycle of a production-oriented Data Science solution—from business understanding and data preparation to explainable AI and deployment through an interactive Streamlit application.
+Rather than focusing solely on predictive performance, the project demonstrates the complete lifecycle of a production-oriented Data Science solution-from business understanding and data preparation to explainable AI and deployment through an interactive Streamlit application.
 
 The solution enables telecom operators to:
 
